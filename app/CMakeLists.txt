@@ -7,9 +7,11 @@ add_library(dtmb_jni SHARED
         src/main/cpp/dtmb_jni.c
 )
 
-# 只链接系统日志/动态加载库
-# 注意：minSdk 17（< API 21）时 dlopen/dlsym 在 libdl，必须显式链接。
+# 链接系统库：
+# - log      __android_log_print
+# - dl       dlopen/dlsym（minSdk 17 < API 21，必须显式链接）
+# - android  ANativeWindow_fromSurface / ANativeWindow_release（native_window_jni.h）
 # pthread 不链：NDK r22+ 已把 pthread 并入 libc（pthread_once 等符号由
 # libc.so 导出），sysroot 里的 libpthread.so stub 已删除，
 # 显式 -lpthread 会报 "unable to find library -lpthread"。
-target_link_libraries(dtmb_jni log dl)
+target_link_libraries(dtmb_jni log dl android)
