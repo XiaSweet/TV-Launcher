@@ -3,7 +3,7 @@ package com.tvbox.desktop;
 import android.content.Intent;
 import android.content.pm.ResolveInfo;
 import android.os.Bundle;
-import android.text.Collator;
+import java.text.Collator;
 import android.view.KeyEvent;
 
 import androidx.appcompat.app.AppCompatActivity;
