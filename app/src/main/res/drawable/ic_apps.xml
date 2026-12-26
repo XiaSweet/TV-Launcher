@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- 2x2 应用网格 -->
+    <path
+        android:fillColor="#ECEFF1"
+        android:pathData="M6,6 h15 v15 h-15 z M27,6 h15 v15 h-15 z M6,27 h15 v15 h-15 z M27,27 h15 v15 h-15 z" />
+</vector>

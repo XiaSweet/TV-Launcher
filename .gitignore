@@ -1,0 +1,17 @@
+# Gradle
+.gradle/
+build/
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+captures/
+
+# NDK / CMake 中间产物
+app/.cxx/
+.externalNativeBuild/
+
+# 系统
+.DS_Store
+Thumbs.db

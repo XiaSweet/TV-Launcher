@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- 圆底 -->
+    <path
+        android:fillColor="#ECEFF1"
+        android:pathData="M24,4 a20,20 0 1,0 0.1,0 z" />
+    <!-- i 的点 -->
+    <path
+        android:fillColor="#101418"
+        android:pathData="M21.5,13 h5 v5 h-5 z" />
+    <!-- i 的竖 -->
+    <path
+        android:fillColor="#101418"
+        android:pathData="M21.5,22 h5 v14 h-5 z" />
+</vector>

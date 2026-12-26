@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- 三条滑杆 -->
+    <path
+        android:fillColor="#ECEFF1"
+        android:pathData="M6,12 h36 v4 h-36 z M6,22 h36 v4 h-36 z M6,32 h36 v4 h-36 z" />
+    <!-- 滑杆旋钮 -->
+    <path
+        android:fillColor="#4FC3F7"
+        android:pathData="M14,8 h8 v12 h-8 z M28,18 h8 v12 h-8 z M18,28 h8 v12 h-8 z" />
+</vector>

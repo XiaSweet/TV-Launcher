@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 信号信息页（DTMB 接口状态 demo） -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/bg"
+    android:padding="32dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/title_info"
+        android:textColor="@color/text_primary"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="@string/info_subtitle"
+        android:textColor="@color/text_secondary"
+        android:textSize="13sp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:orientation="horizontal">
+
+        <!-- 左：状态列表 -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:background="@drawable/tile_bg"
+            android:padding="24dp">
+
+            <TextView style="@style/InfoLabel" android:text="@string/info_backend" />
+            <TextView android:id="@+id/info_backend" style="@style/InfoValue" tools:text="jni(libdtmb.so)" />
+
+            <TextView style="@style/InfoLabel" android:text="@string/info_open" />
+            <TextView android:id="@+id/info_open" style="@style/InfoValue" tools:text="已打开" />
+
+            <TextView style="@style/InfoLabel" android:text="@string/info_channel" />
+            <TextView android:id="@+id/info_channel" style="@style/InfoValue" tools:text="101 CCTV-1 综合  474.0 MHz" />
+
+            <TextView style="@style/InfoLabel" android:text="@string/info_signal" />
+            <TextView android:id="@+id/info_signal" style="@style/InfoValue" tools:text="强度 72%  质量 72%  状态 已锁定  Eb/N0 13.2 dB" />
+
+            <TextView
+                android:id="@+id/info_scan"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:textColor="@color/text_secondary"
+                android:textSize="13sp"
+                tools:text="上次重扫：14 个频道" />
+        </LinearLayout>
+
+        <!-- 右：操作按钮 -->
+        <LinearLayout
+            android:layout_width="220dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="24dp"
+            android:orientation="vertical">
+
+            <Button
+                android:id="@+id/btn_rescan"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="@string/btn_rescan"
+                android:textSize="15sp" />
+
+            <Button
+                android:id="@+id/btn_live"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginTop="12dp"
+                android:text="@string/btn_live"
+                android:textSize="15sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="@string/info_note"
+                android:textColor="@color/text_secondary"
+                android:textSize="12sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">电视桌面</string>
+
+    <!-- 桌面 / 应用列表 -->
+    <string name="title_apps">全部应用</string>
+    <string name="hint_back">按 返回键 回到桌面</string>
+
+    <!-- 直播电视 -->
+    <string name="live_placeholder">DTMB 视频输出区域（演示）</string>
+    <string name="live_hint">OK 频道列表 · UP/DOWN 切台 · 数字键 直接选台 · BACK 回桌面</string>
+    <string name="title_channels">频道列表</string>
+
+    <!-- 信号信息 -->
+    <string name="title_info">信号信息</string>
+    <string name="info_subtitle">DTMB 地面数字电视 · 预留接口运行状态</string>
+    <string name="info_backend">后端</string>
+    <string name="info_open">解调器</string>
+    <string name="info_channel">当前频道</string>
+    <string name="info_signal">信号</string>
+    <string name="btn_rescan">重新搜台</string>
+    <string name="btn_live">打开直播电视</string>
+    <string name="info_note">说明：桌面与直播页只依赖 IDtmb 接口。真机上由 libdtmb_jni.so 通过 dlopen 调用电视厂商 DTMB 库（libdtmb.so / libdtmbapi.so / libdttv.so …）；无硬件时自动回退模拟模式。</string>
+</resources>
